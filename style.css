@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6ff;
+    color: #222;
+}
+
+/* Header */
+header {
+    background: #171c46;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #a78bfa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+/* Hero */
+.hero {
+    min-height: 420px;
+    background: linear-gradient(120deg, #20265d, #6845bb);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag {
+    color: #d7c6ff;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.hero-content > p:not(.tag) {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #ffffff;
+    color: #49308e;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Common sections */
+section:not(.hero) {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+h2 {
+    color: #25245b;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.welcome p,
+.subtitle {
+    color: #666;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Clubs */
+#searchInput {
+    width: 100%;
+    max-width: 400px;
+    padding: 13px;
+    margin: 25px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.club-container,
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.club-card,
+.event-card {
+    background: white;
+    padding: 25px 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #22222212;
+    transition: 0.3s;
+}
+
+.club-card:hover,
+.event-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px #22222220;
+}
+
+.club-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.club-card h3,
+.event-card h3 {
+    color: #35266e;
+    margin-bottom: 12px;
+}
+
+.club-card p,
+.event-card p {
+    color: #666;
+    line-height: 1.6;
+    min-height: 50px;
+}
+
+.join-btn,
+.event-btn {
+    background: #6444b5;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 18px;
+}
+
+.join-btn:hover,
+.event-btn:hover {
+    background: #30205f;
+}
+
+#noResults {
+    color: #777;
+    margin-top: 15px;
+}
+
+/* Events */
+.events-section {
+    background: #ecebfa;
+}
+
+.event-container {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.event-card span {
+    display: inline-block;
+    color: #6845bb;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Benefits */
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.benefits div {
+    background: white;
+    padding: 22px 10px;
+    border-radius: 9px;
+    font-weight: bold;
+    color: #49308e;
+}
+
+/* Footer */
+footer {
+    background: #171c46;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    line-height: 2;
+}
+
+footer h2 {
+    color: white;
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .club-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .event-container {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 450px) {
+    .club-container {
+        grid-template-columns: 1fr;
+    }
+}
